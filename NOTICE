@@ -1,0 +1,22 @@
+This repository is an unofficial derivative work based on NEMU from:
+
+  https://github.com/NJU-ProjectN/nemu
+
+Attribution and licensing notes:
+
+1. Original NEMU code in this repository retains the original copyright,
+   patent, trademark, and disclaimer notices preserved in source headers and
+   in the repository LICENSE file.
+
+2. Unless a file states otherwise, project-specific additions in this
+   repository snapshot are intended to be distributed under Mulan PSL v2
+   together with the repository as a whole.
+
+3. Bundled third-party components under directories such as `tools/` and
+   `resource/` may carry their own original notices and license terms. Those
+   notices should be retained when redistributing the repository or derived
+   release packages.
+
+4. The names "NEMU" and "NJU-ProjectN" are used here for attribution and
+   compatibility/provenance description only, and do not imply endorsement by
+   the upstream project or its authors.

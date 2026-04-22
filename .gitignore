@@ -1,0 +1,33 @@
+# Build outputs
+build/
+include/config/
+include/generated/
+.config
+.config.old
+
+# Tool build outputs
+tools/*/build/
+tools/*/*/build/
+
+# Generated objects and logs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.d
+*.log
+*.tmp
+*.out
+
+# Demo-generated binaries
+demos/*.bin
+demos/*.elf
+
+# Python and editor cache
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
